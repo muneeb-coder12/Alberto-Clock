@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <title>Alberto Watch Company | Luxury Timepieces & Repair</title>
+  <meta name="description" content="Alberto Watch Company – Full-service watch repair, appraisal, and retail. Finest selection of luxury timepieces including Rolex, Michael Kors, Citizen Eco-Drive, Bulova and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div id="preloader" class="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-name">ALBERTO</div>
+      <div class="preloader-bar">
+        <div class="preloader-bar-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="34" height="34">
+            <defs>
+              <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f0d78c"/>
+                <stop offset="40%" stop-color="#c9a84c"/>
+                <stop offset="100%" stop-color="#8a7029"/>
+              </linearGradient>
+              <linearGradient id="logoGradSoft" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#c9a84c" stop-opacity="0.18"/>
+                <stop offset="100%" stop-color="#e0c36a" stop-opacity="0.4"/>
+              </linearGradient>
+              <filter id="logoGlow" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="1.1" result="b"/>
+                <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+            <polygon points="24,2 42,13 42,35 24,46 6,35 6,13" fill="url(#logoGradSoft)" stroke="url(#logoGrad)" stroke-width="1.35"/>
+            <circle cx="24" cy="24" r="11.5" fill="none" stroke="url(#logoGrad)" stroke-width="1.1"/>
+            <g stroke="url(#logoGrad)" stroke-width="1.35" stroke-linecap="round" opacity="0.9">
+              <line x1="24" y1="14.5" x2="24" y2="16.3"/>
+              <line x1="24" y1="31.7" x2="24" y2="33.5"/>
+              <line x1="14.5" y1="24" x2="16.3" y2="24"/>
+              <line x1="31.7" y1="24" x2="33.5" y2="24"/>
+            </g>
+            <g filter="url(#logoGlow)" stroke="url(#logoGrad)" stroke-linecap="round" fill="none">
+              <line x1="24" y1="24" x2="24" y2="16.8" stroke-width="1.9"/>
+              <line x1="24" y1="24" x2="30.2" y2="27.8" stroke-width="1.55"/>
+            </g>
+            <circle cx="24" cy="24" r="2.3" fill="url(#logoGrad)"/>
+            <circle cx="24" cy="24" r="0.85" fill="#0c0c0e" opacity="0.4"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span class="logo-name">ALBERTO</span>
+          <span class="logo-sub">WATCH CO.</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#products" class="nav-link" data-section="products">Products</a>
+        <a href="#technology" class="nav-link" data-section="technology">Tech</a>
+        <a href="#gallery" class="nav-link" data-section="gallery">Gallery</a>
+        <a href="#store-locator" class="nav-link" data-section="store-locator">Store</a>
+        <a href="#support" class="nav-link" data-section="support">Support</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="visitor-count" id="visitor-count" title="Total Visitors">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+          </svg>
+          <span id="visitor-number">0</span>
+        </div>
+        <div class="nav-search" id="nav-search">
+          <svg class="nav-search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.3-4.3" />
+          </svg>
+          <input type="text" id="nav-search-input" placeholder="Search products..." autocomplete="off" aria-label="Search all products" />
+
+          <div class="nav-search-dropdown" id="nav-search-dropdown"></div>
+        </div>
+        <button class="icon-btn auth-btn" id="auth-toggle" aria-label="Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+            <circle cx="12" cy="7" r="4" />
+          </svg>
+          <span class="auth-label" id="auth-label">Login</span>
+        </button>
+        <button class="icon-btn cart-btn" id="cart-toggle" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+            <path d="M3 6h18" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="search-overlay" id="search-overlay">
+    <div class="search-box">
+      <input type="text" id="search-input" placeholder="Search all products by name, category or price..." autocomplete="off" />
+
+      <button id="search-close" aria-label="Close search">&times;</button>
+    </div>
+    <div class="search-results" id="search-results"></div>
+  </div>
+
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="close-btn" id="cart-close">&times;</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Subtotal</span>
+        <strong id="cart-total">$0.00</strong>
+      </div>
+      <button class="btn btn-primary btn-full" id="checkout-btn">Proceed to Checkout</button>
+      <button class="btn btn-outline btn-full" id="clear-cart">Clear Cart</button>
+    </div>
+  </aside>
+
+  <div class="modal-overlay" id="checkout-overlay"></div>
+  <div class="modal checkout-modal" id="checkout-modal">
+    <button class="modal-close" id="checkout-close">&times;</button>
+    <div class="modal-content checkout-content">
+      <div class="checkout-steps">
+        <div class="step active" data-step="1"><span>1</span> Cart</div>
+        <div class="step" data-step="2"><span>2</span> Shipping</div>
+        <div class="step" data-step="3"><span>3</span> Payment</div>
+        <div class="step" data-step="4"><span>4</span> Confirm</div>
+      </div>
+
+      <div class="checkout-step-panel active" id="step-1">
+        <h2>Review Your Cart</h2>
+        <div id="checkout-summary" class="checkout-summary"></div>
+        <div class="checkout-total-row">
+          <span>Order Total</span>
+          <strong id="checkout-total">$0.00</strong>
+        </div>
+        <div class="checkout-actions">
+          <button type="button" class="btn btn-outline" id="back-to-cart">Back to Cart</button>
+          <button type="button" class="btn btn-primary" id="to-shipping">Continue to Shipping</button>
+        </div>
+      </div>
+
+      <div class="checkout-step-panel" id="step-2">
+        <h2>Shipping Information</h2>
+        <form id="shipping-form" class="checkout-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="ship-fname">First Name *</label>
+              <input type="text" id="ship-fname" required placeholder="John" />
+            </div>
+            <div class="form-group">
+              <label for="ship-lname">Last Name *</label>
+              <input type="text" id="ship-lname" required placeholder="Doe" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="ship-email">Email Address *</label>
+            <input type="email" id="ship-email" required placeholder="john@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="ship-phone">Phone Number *</label>
+            <input type="tel" id="ship-phone" required placeholder="+92 300 1234567" />
+          </div>
+          <div class="form-group">
+            <label for="ship-address">Street Address *</label>
+            <input type="text" id="ship-address" required placeholder="House 12, Street 5, DHA Phase 5" />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="ship-city">City *</label>
+              <input type="text" id="ship-city" required placeholder="Karachi" />
+            </div>
+            <div class="form-group">
+              <label for="ship-state">State / Province *</label>
+              <input type="text" id="ship-state" required placeholder="Sindh" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="ship-zip">ZIP / Postal Code *</label>
+              <input type="text" id="ship-zip" required placeholder="75500" />
+            </div>
+            <div class="form-group">
+              <label for="ship-country">Country *</label>
+              <select id="ship-country" required>
+                <option value="">Select Country</option>
+                <option value="PK" selected>Pakistan</option>
+                <option value="US">United States</option>
+                <option value="CA">Canada</option>
+                <option value="UK">United Kingdom</option>
+                <option value="AU">Australia</option>
+                <option value="IN">India</option>
+                <option value="AE">United Arab Emirates</option>
+                <option value="OTHER">Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="ship-notes">Order Notes (Optional)</label>
+            <textarea id="ship-notes" rows="2" placeholder="Gift wrapping, delivery instructions..."></textarea>
+          </div>
+          <div class="checkout-actions">
+            <button type="button" class="btn btn-outline" id="back-to-review">Back</button>
+            <button type="submit" class="btn btn-primary">Continue to Payment</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="checkout-step-panel" id="step-3">
+        <h2>Payment Method</h2>
+        <div class="payment-methods">
+          <label class="payment-option">
+            <input type="radio" name="payment" value="card" checked />
+            <div class="payment-card">
+              <div class="payment-icon">💳</div>
+              <div>
+                <strong>Credit / Debit Card</strong>
+                <span>Visa, Mastercard, Amex, Discover</span>
+              </div>
+            </div>
+          </label>
+          <label class="payment-option">
+            <input type="radio" name="payment" value="paypal" />
+            <div class="payment-card">
+              <div class="payment-icon">🅿️</div>
+              <div>
+                <strong>PayPal</strong>
+                <span>Pay securely with your PayPal account</span>
+              </div>
+            </div>
+          </label>
+          <label class="payment-option">
+            <input type="radio" name="payment" value="bank" />
+            <div class="payment-card">
+              <div class="payment-icon">🏦</div>
+              <div>
+                <strong>Bank Transfer</strong>
+                <span>Direct bank wire transfer</span>
+              </div>
+            </div>
+          </label>
+          <label class="payment-option">
+            <input type="radio" name="payment" value="cod" />
+            <div class="payment-card">
+              <div class="payment-icon">💵</div>
+              <div>
+                <strong>Cash on Delivery</strong>
+                <span>Pay when you receive your order</span>
+              </div>
+            </div>
+          </label>
+        </div>
+
+        <div id="card-form" class="card-form">
+          <div class="form-group">
+            <label for="card-number">Card Number *</label>
+            <input type="text" id="card-number" placeholder="ACCT-000035" maxlength="19" />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="card-expiry">Expiry Date *</label>
+              <input type="text" id="card-expiry" placeholder="MM/YY" maxlength="5" />
+            </div>
+            <div class="form-group">
+              <label for="card-cvc">CVC *</label>
+              <input type="text" id="card-cvc" placeholder="123" maxlength="4" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="card-name">Name on Card *</label>
+            <input type="text" id="card-name" placeholder="John Doe" />
+          </div>
+        </div>
+
+        <div class="checkout-actions">
+          <button type="button" class="btn btn-outline" id="back-to-shipping">Back</button>
+          <button type="button" class="btn btn-primary" id="to-confirm">Review & Place Order</button>
+        </div>
+      </div>
+
+      <div class="checkout-step-panel" id="step-4">
+        <div class="confirm-success">
+          <div class="success-icon">✓</div>
+          <h2>Order Confirmed!</h2>
+          <p class="confirm-msg">Thank you for shopping with Alberto Watch Company.</p>
+          <div class="order-details" id="order-details"></div>
+          <p class="confirm-note">A confirmation email has been sent. Our team will contact you shortly to finalize delivery.</p>
+          <button type="button" class="btn btn-primary" id="finish-order">Continue Shopping</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal-overlay"></div>
+  <div class="modal product-modal" id="product-modal">
+    <button class="modal-close" id="modal-close">&times;</button>
+    <div class="modal-content" id="modal-content"></div>
+  </div>
+
+  <div class="modal-overlay" id="auth-overlay"></div>
+  <div class="modal auth-modal" id="auth-modal">
+    <button class="modal-close" id="auth-close">&times;</button>
+    <div class="modal-content auth-content">
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-tab="login">Login</button>
+        <button class="auth-tab" data-tab="signup">Sign Up</button>
+      </div>
+
+      <form id="login-form" class="auth-form active">
+        <h2 class="auth-title">Welcome Back</h2>
+        <p class="auth-subtitle">Sign in to your Alberto Watch Co. account</p>
+        <div class="form-group">
+          <label for="login-email">Email Address</label>
+          <input type="email" id="login-email" required placeholder="you@example.com" autocomplete="email" />
+        </div>
+        <div class="form-group">
+          <label for="login-password">Password</label>
+          <input type="password" id="login-password" required placeholder="••••••••" autocomplete="current-password" minlength="6" />
+        </div>
+        <div class="auth-error" id="login-error"></div>
+        <button type="submit" class="btn btn-primary auth-submit">Login</button>
+        <p class="auth-switch">Don't have an account? <a href="#" id="switch-to-signup">Sign Up</a></p>
+      </form>
+
+      <form id="signup-form" class="auth-form">
+        <h2 class="auth-title">Create Account</h2>
+        <p class="auth-subtitle">Join Alberto Watch Co. for exclusive offers</p>
+        <div class="form-group">
+          <label for="signup-name">Full Name</label>
+          <input type="text" id="signup-name" required placeholder="John Doe" autocomplete="name" />
+        </div>
+        <div class="form-group">
+          <label for="signup-email">Email Address</label>
+          <input type="email" id="signup-email" required placeholder="you@example.com" autocomplete="email" />
+        </div>
+        <div class="form-group">
+          <label for="signup-password">Password</label>
+          <input type="password" id="signup-password" required placeholder="Min. 6 characters" autocomplete="new-password" minlength="6" />
+        </div>
+        <div class="form-group">
+          <label for="signup-confirm">Confirm Password</label>
+          <input type="password" id="signup-confirm" required placeholder="Confirm password" autocomplete="new-password" minlength="6" />
+        </div>
+        <div class="auth-error" id="signup-error"></div>
+        <button type="submit" class="btn btn-primary auth-submit">Create Account</button>
+        <p class="auth-switch">Already have an account? <a href="#" id="switch-to-login">Login</a></p>
+      </form>
+
+      <div id="auth-logged-in" class="auth-logged-in" style="display:none;">
+        <div class="auth-user-avatar" id="auth-avatar">U</div>
+        <h2 class="auth-title" id="auth-user-name">User</h2>
+        <p class="auth-subtitle" id="auth-user-email">user@example.com</p>
+        <button type="button" class="btn btn-outline" id="logout-btn">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+
+      <div class="hero-digital-clock" id="hero-digital-clock" aria-label="Live digital clock">
+        <div class="clock-digits">
+          <span class="digit-box" id="h1">0</span>
+          <span class="digit-box" id="h2">0</span>
+          <span class="digit-sep">:</span>
+          <span class="digit-box" id="m1">0</span>
+          <span class="digit-box" id="m2">0</span>
+          <span class="digit-sep">:</span>
+          <span class="digit-box" id="s1">0</span>
+          <span class="digit-box" id="s2">0</span>
+          <span class="ampm-box" id="ampm">AM</span>
+        </div>
+        <span class="clock-date" id="clock-date">—</span>
+      </div>
+      <p class="hero-eyebrow">Full-Service Watch Repair • Appraisal • Retail</p>
+      <h1 class="hero-title">Alberto<br>Watch Company</h1>
+      <p class="hero-subtitle">Offering the finest selection of luxury timepieces with unparalleled first-class service. Rolex, Michael Kors, Citizen Eco-Drive, Bulova and more.</p>
+      <div class="hero-cta">
+        <a href="#products" class="btn btn-primary">Shop Collection</a>
+        <a href="#about" class="btn btn-ghost">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <section class="featured section">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Handpicked</p>
+        <h2 class="section-title">Featured Timepieces</h2>
+      </div>
+      <div class="featured-grid" id="featured-grid"></div>
+    </div>
+  </section>
+
+  <section class="categories section" id="products">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Explore Our Line-up</p>
+        <h2 class="section-title">Product Collections</h2>
+        <p class="section-desc">Select a category to view the complete list of watches</p>
+      </div>
+      <div class="categories-grid">
+        <button class="category-card" data-filter="luxury">
+          <div class="category-img" style="background-image:url('images/patek.png')"></div>
+          <div class="category-content">
+            <h3>Luxury</h3>
+            <p>Premium craftsmanship & prestige</p>
+          </div>
+        </button>
+        <button class="category-card" data-filter="vintage">
+          <div class="category-img" style="background-image:url('images/tissot.png')"></div>
+          <div class="category-content">
+            <h3>Vintage</h3>
+            <p>Timeless classics with heritage</p>
+          </div>
+        </button>
+        <button class="category-card" data-filter="smart">
+          <div class="category-img" style="background-image:url('images/citizen.png')"></div>
+          <div class="category-content">
+            <h3>Smart Watches</h3>
+            <p>Connected tech meets style</p>
+          </div>
+        </button>
+        <button class="category-card" data-filter="sport">
+          <div class="category-img" style="background-image:url('images/sports.png')"></div>
+          <div class="category-content">
+            <h3>Sport</h3>
+            <p>Performance & durability</p>
+          </div>
+        </button>
+        <button class="category-card" data-filter="dive">
+          <div class="category-img" style="background-image:url('images/abyss.png')"></div>
+          <div class="category-content">
+            <h3>Dive</h3>
+            <p>Water-resistant instruments</p>
+          </div>
+        </button>
+        <button class="category-card" data-filter="chronograph">
+          <div class="category-img" style="background-image:url('images/pulse chrono.png')"></div>
+          <div class="category-content">
+            <h3>Chronograph</h3>
+            <p>Precision timing pieces</p>
+          </div>
+        </button>
+        <button class="category-card" data-filter="automatic">
+          <div class="category-img" style="background-image:url('images/aurora automatic.png')"></div>
+          <div class="category-content">
+            <h3>Automatic</h3>
+            <p>Self-winding mechanical</p>
+          </div>
+        </button>
+        <button class="category-card" data-filter="dress">
+          <div class="category-img" style="background-image:url('images/soltice.png')"></div>
+          <div class="category-content">
+            <h3>Dress</h3>
+            <p>Elegant formal watches</p>
+          </div>
+        </button>
+        <button class="category-card" data-filter="field">
+          <div class="category-img" style="background-image:url('images/wenger.png')"></div>
+          <div class="category-content">
+            <h3>Field</h3>
+            <p>Rugged outdoor ready</p>
+          </div>
+        </button>
+        <button class="category-card" data-filter="limited">
+          <div class="category-img" style="background-image:url('images/luxury-yacht.png')"></div>
+          <div class="category-content">
+            <h3>Limited Edition</h3>
+            <p>Exclusive special pieces</p>
+          </div>
+        </button>
+        <button class="category-card" data-filter="all">
+          <div class="category-img" style="background-image:url('images/rolex.png')"></div>
+          <div class="category-content">
+            <h3>All Watches</h3>
+            <p>Complete collection</p>
+          </div>
+        </button>
+        <button class="category-card" data-filter="luxury">
+          <div class="category-img" style="background-image:url('images/luxury01.png')"></div>
+          <div class="category-content">
+            <h3>Prestige</h3>
+            <p>Top-tier luxury selection</p>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="products section" id="collection">
+    <div class="container">
+      <div class="products-header">
+        <div>
+          <p class="eyebrow">Collection</p>
+          <h2 class="section-title" id="products-title">All Watches</h2>
+        </div>
+        <div class="products-controls">
+          <select id="sort-select">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="name">Name A-Z</option>
+          </select>
+        </div>
+      </div>
+      <div class="products-grid" id="products-grid"></div>
+      <p class="no-results" id="no-results" style="display:none;">No watches found in this category.</p>
+    </div>
+  </section>
+
+  <section class="price-list section" id="price-list">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Transparent Pricing</p>
+        <h2 class="section-title">Complete Price List</h2>
+      </div>
+      <div class="price-table-wrap">
+        <table class="price-table" id="price-table">
+          <thead>
+            <tr>
+              <th>Watch</th>
+              <th>Category</th>
+              <th>Price</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="price-table-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="technology section" id="technology">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Innovation</p>
+        <h2 class="section-title">Technology in Our Watches</h2>
+      </div>
+      <div class="tech-grid">
+        <div class="tech-card">
+          <div class="tech-icon">⚙️</div>
+          <h3>Automatic Movements</h3>
+          <p>Self-winding mechanical calibers with high power reserve, visible through exhibition casebacks on selected models.</p>
+        </div>
+        <div class="tech-card">
+          <div class="tech-icon">🔋</div>
+          <h3>Eco-Drive Technology</h3>
+          <p>Citizen Eco-Drive watches convert light into energy. Never need a battery change and run for months in the dark.</p>
+        </div>
+        <div class="tech-card">
+          <div class="tech-icon">📡</div>
+          <h3>Smart Connectivity</h3>
+          <p>Bluetooth and app integration for notifications, activity tracking, and customizable watch faces on our smart lineup.</p>
+        </div>
+        <div class="tech-card">
+          <div class="tech-icon">💧</div>
+          <h3>Water Resistance</h3>
+          <p>From 30m everyday resistance to 300m professional dive capability with helium escape valves on select pieces.</p>
+        </div>
+        <div class="tech-card">
+          <div class="tech-icon">💎</div>
+          <h3>Sapphire Crystal</h3>
+          <p>Scratch-resistant sapphire glass with anti-reflective coating for superior clarity and durability.</p>
+        </div>
+        <div class="tech-card">
+          <div class="tech-icon">🛠️</div>
+          <h3>In-House Service</h3>
+          <p>Full repair, appraisal, and maintenance services by certified watchmakers for all major brands we carry.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Visual Journey</p>
+        <h2 class="section-title">Gallery</h2>
+      </div>
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </div>
+  </section>
+
+  <section class="store-locator section" id="store-locator">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Visit Us</p>
+        <h2 class="section-title">Store Locator</h2>
+      </div>
+      <div class="store-card">
+        <div class="store-info">
+          <h3>Alberto Watch Company – Flagship Store</h3>
+          <p><strong>Address:</strong> Shop 12, Zamzama Boulevard<br>DHA Phase 5, Karachi, Pakistan</p>
+          <p><strong>Hours:</strong> Mon–Sat 11:00 AM – 9:00 PM<br>Sunday 12:00 PM – 7:00 PM</p>
+          <p><strong>Phone:</strong> +92 21 3582 0192</p>
+          <p><strong>Email:</strong> store@albertowatch.com</p>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Shop+12,+Zamzama+Boulevard,+DHA+Phase+5,+Karachi,+Pakistan" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Get Directions</a>
+          <a href="#contact" class="btn btn-outline" style="margin-left:0.5rem;">Contact Us</a>
+        </div>
+        <div class="store-map">
+          <iframe
+            title="Alberto Watch Company Location Map"
+            src="https://maps.google.com/maps?q=Shop+12,+Zamzama+Boulevard,+DHA+Phase+5,+Karachi,+Pakistan&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            width="100%"
+            height="100%"
+            style="border:0; border-radius: inherit; min-height: 280px;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="support section" id="support">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">We're Here to Help</p>
+        <h2 class="section-title">Support</h2>
+      </div>
+      <div class="support-grid">
+        <div class="support-card">
+          <h3>Watch Repair</h3>
+          <p>Battery replacement, movement service, crystal replacement, polishing, and full overhauls by certified technicians.</p>
+        </div>
+        <div class="support-card">
+          <h3>Appraisal Services</h3>
+          <p>Professional appraisals for insurance, estate, or resale purposes. Detailed documentation provided.</p>
+        </div>
+        <div class="support-card">
+          <h3>Warranty & Returns</h3>
+          <p>Manufacturer warranties honored. 14-day return policy on unused items with original packaging.</p>
+        </div>
+        <div class="support-card">
+          <h3>Care & Maintenance</h3>
+          <p>Tips and recommended service intervals for automatic, quartz, and smart watches.</p>
+        </div>
+        <div class="support-card">
+          <h3>Strap & Bracelet</h3>
+          <p>Strap replacement, bracelet sizing, clasp repair, and custom leather or NATO options available in-store.</p>
+        </div>
+        <div class="support-card">
+          <h3>Water Resistance Test</h3>
+          <p>Pressure testing and gasket replacement to ensure your dive or everyday watch stays water-safe.</p>
+        </div>
+        <div class="support-card">
+          <h3>Battery & Cell Service</h3>
+          <p>Quick battery changes for quartz and Eco-Drive checks. Same-day service on most models.</p>
+        </div>
+        <div class="support-card">
+          <h3>Polishing & Refinishing</h3>
+          <p>Case and bracelet refinishing to restore original shine while preserving value of luxury pieces.</p>
+        </div>
+        <div class="support-card">
+          <h3>Authentication</h3>
+          <p>Expert authentication for pre-owned Rolex, Patek, and other prestige brands before purchase or sale.</p>
+        </div>
+        <div class="support-card">
+          <h3>Trade-In Program</h3>
+          <p>Trade your current watch toward a new purchase. Fair evaluation and competitive credit offered.</p>
+        </div>
+        <div class="support-card">
+          <h3>Gift Services</h3>
+          <p>Gift wrapping, engraving, and special packaging for birthdays, anniversaries, and corporate gifts.</p>
+        </div>
+        <div class="support-card">
+          <h3>After-Sales Support</h3>
+          <p>Ongoing assistance after purchase — sizing adjustments, usage guidance, and service reminders.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-content">
+        <p class="eyebrow">Our Story</p>
+        <h2 class="section-title">About Alberto Watch Company</h2>
+        <p>Alberto Watch Company is a full-service watch repair, appraisal, and retail store dedicated to offering the finest selection of luxury timepieces. We combine decades of horological expertise with first-class customer service.</p>
+        <p>Whether you are looking for a new Rolex, a reliable Citizen Eco-Drive, a stylish Michael Kors, or need expert repair and appraisal, our team is ready to assist you with knowledge and care.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <strong>25+</strong>
+            <span>Years Experience</span>
+          </div>
+          <div class="stat">
+            <strong>5000+</strong>
+            <span>Watches Serviced</span>
+          </div>
+          <div class="stat">
+            <strong>50+</strong>
+            <span>Brands Carried</span>
+          </div>
+        </div>
+        <div class="team-credits">
+          <p class="team-label">Website crafted by</p>
+          <div class="team-names">
+            <span>Hamza</span>
+            <span>Abeer</span>
+            <span>Muneeb ur Rehman</span>
+            <span>Usman</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-image">
+        <img src="images/luxury-yacht.png" alt="Alberto Watch Company" />
+      </div>
+    </div>
+  </section>
+
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Get in Touch</p>
+        <h2 class="section-title">Contact Us</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <strong>Email</strong>
+            <a href="mailto:info@albertowatch.com">info@albertowatch.com</a>
+          </div>
+          <div class="contact-item">
+            <strong>Phone</strong>
+            <a href="tel:+922135820192">+92 21 3582 0192</a>
+          </div>
+          <div class="contact-item">
+            <strong>Address</strong>
+            <p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Shop+12,+Zamzama+Boulevard,+DHA+Phase+5,+Karachi,+Pakistan" target="_blank" rel="noopener noreferrer" title="Open in Google Maps">
+                Shop 12, Zamzama Boulevard<br>DHA Phase 5, Karachi, Pakistan
+              </a>
+            </p>
+          </div>
+
+          <div class="contact-item">
+            <strong>Business Hours</strong>
+            <p>Mon–Sat: 11:00 AM – 9:00 PM<br>Sunday: 12:00 PM – 7:00 PM</p>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="c-name">Name</label>
+              <input type="text" id="c-name" required placeholder="Your name" />
+            </div>
+            <div class="form-group">
+              <label for="c-email">Email</label>
+              <input type="email" id="c-email" required placeholder="you@example.com" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="c-subject">Subject</label>
+            <input type="text" id="c-subject" placeholder="How can we help?" />
+          </div>
+          <div class="form-group">
+            <label for="c-message">Message</label>
+            <textarea id="c-message" rows="5" required placeholder="Your message..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="sitemap">
+    <div class="footer-glow"></div>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="logo footer-logo">
+            <span class="logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="36" height="36">
+                <polygon points="24,2 42,13 42,35 24,46 6,35 6,13" fill="url(#logoGradSoft)" stroke="url(#logoGrad)" stroke-width="1.35"/>
+                <circle cx="24" cy="24" r="11.5" fill="none" stroke="url(#logoGrad)" stroke-width="1.1"/>
+                <g stroke="url(#logoGrad)" stroke-width="1.35" stroke-linecap="round" opacity="0.9">
+                  <line x1="24" y1="14.5" x2="24" y2="16.3"/>
+                  <line x1="24" y1="31.7" x2="24" y2="33.5"/>
+                  <line x1="14.5" y1="24" x2="16.3" y2="24"/>
+                  <line x1="31.7" y1="24" x2="33.5" y2="24"/>
+                </g>
+                <g stroke="url(#logoGrad)" stroke-linecap="round" fill="none">
+                  <line x1="24" y1="24" x2="24" y2="16.8" stroke-width="1.9"/>
+                  <line x1="24" y1="24" x2="30.2" y2="27.8" stroke-width="1.55"/>
+                </g>
+                <circle cx="24" cy="24" r="2.3" fill="url(#logoGrad)"/>
+                <circle cx="24" cy="24" r="0.85" fill="#0c0c0e" opacity="0.4"/>
+              </svg>
+            </span>
+            <span class="logo-text">
+              <span class="logo-name">ALBERTO</span>
+              <span class="logo-sub">WATCH CO.</span>
+            </span>
+          </a>
+          <p class="footer-tagline">Full-service watch repair, appraisal &amp; retail. The finest selection of luxury timepieces in Karachi.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn" aria-label="Instagram" title="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" fill="currentColor"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Facebook" title="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="WhatsApp" title="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.5 8.5 0 0 1-12.8 7.3L3 21l2.3-5.1A8.5 8.5 0 1 1 21 11.5z"/><path d="M8.5 9.5c.5 1.5 2 3.5 3.5 4s2-.2 2.3-.5"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="YouTube" title="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22.5 6.5s-.2-1.5-.8-2.2c-.8-.8-1.7-.8-2.1-.9C16.5 3 12 3 12 3s-4.5 0-7.6.4c-.4 0-1.3.1-2.1.9-.6.7-.8 2.2-.8 2.2S1.3 8.3 1.3 10v1.9c0 1.8.2 3.5.2 3.5s.2 1.5.8 2.2c.8.8 1.9.8 2.4.9 1.7.2 7.3.4 7.3.4s4.5 0 7.6-.4c.4 0 1.3-.1 2.1-.9.6-.7.8-2.2.8-2.2s.2-1.8.2-3.5V10c0-1.7-.2-3.5-.2-3.5z"/><polygon points="10 14.5 15.5 11.5 10 8.5" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-cols">
+          <div class="footer-links">
+            <h4>Explore</h4>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#technology">Technology</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#price-list">Price List</a>
+          </div>
+          <div class="footer-links">
+            <h4>Collections</h4>
+            <a href="#products" data-filter-link="luxury">Luxury</a>
+            <a href="#products" data-filter-link="vintage">Vintage</a>
+            <a href="#products" data-filter-link="smart">Smart Watches</a>
+            <a href="#products" data-filter-link="sport">Sport</a>
+            <a href="#products" data-filter-link="dive">Dive</a>
+            <a href="#products" data-filter-link="limited">Limited Edition</a>
+          </div>
+          <div class="footer-links">
+            <h4>Company</h4>
+            <a href="#about">About Us</a>
+            <a href="#support">Support</a>
+            <a href="#store-locator">Store Locator</a>
+            <a href="#contact">Contact Us</a>
+          </div>
+          <div class="footer-newsletter">
+            <h4>Stay Updated</h4>
+            <p>New arrivals &amp; exclusive offers.</p>
+            <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault(); showToast('Subscribed successfully!'); this.reset();">
+              <input type="email" placeholder="Your email" required aria-label="Email for newsletter" />
+              <button type="submit" aria-label="Subscribe">→</button>
+            </form>
+            <div class="footer-contact-mini">
+              <a href="tel:+922135820192">+92 21 3582 0192</a>
+              <a href="mailto:info@albertowatch.com">info@albertowatch.com</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Shop+12,+Zamzama+Boulevard,+DHA+Phase+5,+Karachi,+Pakistan" target="_blank" rel="noopener noreferrer" title="Open shop location in Google Maps">Shop 12, Zamzama Blvd, DHA Phase 5, Karachi</a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Alberto Watch Company. All rights reserved.<br class="footer-br" />
+          <span class="footer-dev">Designed &amp; developed by Hamza · Abeer · Muneeb ur Rehman · Usman</span>
+        </p>
+        <div class="footer-bottom-links">
+          <a href="#support">Privacy</a>
+          <a href="#support">Terms</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Shop+12,+Zamzama+Boulevard,+DHA+Phase+5,+Karachi,+Pakistan" target="_blank" rel="noopener noreferrer" title="View our shop location on Google Maps">Sitemap / Map</a>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <div class="ticker" id="ticker">
+    <div class="ticker-track" id="ticker-track">
+      <span id="ticker-content">Loading date, time & location...</span>
+      <span id="ticker-content-2" aria-hidden="true">Loading date, time & location...</span>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
